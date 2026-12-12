@@ -1,5 +1,7 @@
 # Archimedes
 
+[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Archimedes is an interactive, cross-platform CLI toolkit for selecting Docker/Linux repositories or locally installed Docker images, turning them into portable `.tar` artifacts and, on Windows, optional WSL2 distributions.
 
 It can pull an image from a registry, reuse a local image, or build one from a Dockerfile. The CLI then asks which export format you want, where the files should be written, and whether a generated RootFS should be imported into WSL2 when WSL is available.
